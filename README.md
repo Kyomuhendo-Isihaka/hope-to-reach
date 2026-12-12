@@ -28,3 +28,8 @@ Generated with the built-in imagegen tool, then optimized to JPEG for website us
 Performance prompt: “Premium cinematic editorial photograph of a fictional Black African female gospel vocalist with natural hair and elegant black outfit, eyes closed singing into a handheld microphone, one hand raised; three Black African backing vocalists and live band in the background, dramatic warm amber spotlights and subtle haze, black stage, authentic worship energy. Wide landscape, singer at right third, darker left third. No text, logos or watermarks.”
 
 Group prompt: “Photorealistic editorial wide landscape photograph of a fictional East African gospel music group of seven Black African men and women singing together in a lush outdoor garden, two men wearing white shirts with kente fabric accents and holding acoustic guitar, women wearing elegant black tops and orange green African wax print skirts and headbands, authentic joyful candid expressions. Warm natural late afternoon sunshine, softly blurred greenery. Professional photography, waist up group composition, no text, no logos. For a gospel ministry website concept.”
+
+
+## Handover verification
+
+Run `npm run check` before publishing. Review gallery filters, lightbox keyboard navigation and reduced-motion behavior. Verify booking enquiry preview, copy and download, and clearly distinguish the demo workflow from actual submission. Replace demo event details with approved information.
